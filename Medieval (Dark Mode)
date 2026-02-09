@@ -1,0 +1,682 @@
+/* ============================================
+   MEDIEVAL AO3 SITE SKIN
+   ============================================ */
+
+/* ===== BASIC RESETS & GLOBAL STYLES ===== */
+#greeting img.icon {
+  display: none;
+}
+
+.comment div.icon {
+  box-shadow: none;
+  border: 2px solid #ab3740;
+}
+
+body {
+  font: Georgia, serif;
+  color: white;
+}
+
+/* Default link color */
+#main a {
+  color: white;
+}
+
+/* ===== HEADER & NAVIGATION ===== */
+#header {
+  background: url("https://64.media.tumblr.com/b0d2bb70b9e312e102c232ce63897fbc/ad2373978cc6ca4e-08/s1280x1920/2f5b97b121b5b28ccdd829bbf196068c32dc20f6.png");
+  padding-top: 30px;
+  background-size: contain;
+  background-position-x: right;
+  background-position-y: top;
+  background-repeat: no-repeat;
+}
+
+#header .logo,
+#header .heading sup,
+#header h1.heading span {
+  display: none;
+}
+
+#header h1.heading a::before {
+  display: inline-block;
+  width: 284px;
+  height: 80px;
+  content: " ";
+  background-image: url("https://64.media.tumblr.com/e685e88fb61d772890c312eb38ccbea0/ad2373978cc6ca4e-91/s2048x3072/a1ef9b3223b3f1d8fab4db140d17082a7c62f0ab.png");
+  background-size: 284px 80px;
+}
+
+#header .heading {
+  height: 13em;
+}
+
+#header .primary {
+  background: transparent;
+  box-shadow: none;
+}
+
+#greeting .menu {
+  width: 12em !important;
+}
+
+#header .menu {
+  width: 20em;
+}
+
+/* Header text colors */
+#header .menu,
+#header a.dropdown-toggle,
+#greeting .user > li:nth-of-type(3) a,
+#footer .heading,
+#footer a,
+#footer li {
+  color: #d54c58;
+  font-variant: small-caps;
+  font-weight: bold;
+}
+
+#header .menu li a {
+  color: #d54c58 !important;
+  border: none !important;
+  font-weight: normal !important;
+}
+
+#header .menu li {
+  border-bottom: none;
+}
+
+#header a.dropdown-toggle:hover,
+#greeting .user > li:nth-of-type(3) a:hover {
+  background: none;
+  color: #fdd9dc;
+}
+
+/* ===== BACKGROUND PATTERNS & TEXTURES ===== */
+/* Repeating parchment pattern */
+#outer,
+#header .menu,
+ol.index.group,
+.listbox .index,
+span.question,
+#dashboard a:hover,
+.statistics .index li:nth-of-type(2n),
+dl.index dd,
+.reading h4.viewed {
+  background: url("https://i.imgur.com/DuT1gfT.png");
+  background-size: 300px;
+}
+
+/* Icon backgrounds */
+.skins .primary .icon,
+.index .picture .icon {
+  background: url("https://64.media.tumblr.com/3fa8d07d0c9bcb7368add5dd0bc21130/28df75b586705f4b-3d/s1280x1920/f1d12fbd48c009f3a16f6d704c3dacbc1de44772.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.tag .primary .icon {
+  background: url("https://64.media.tumblr.com/22f98264d45141b77baf7da45040f7db/28df75b586705f4b-ce/s540x810/b4cdb76994edde6180e098c114cd3862328ac124.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.admin .primary .icon {
+  display: none;
+}
+
+/* Decorative image backgrounds */
+.splash .news blockquote p:first-child {
+  padding-left: 105px;
+  background: url("https://64.media.tumblr.com/7495768c034c4d677d0240769e1b92ac/ad2373978cc6ca4e-61/s400x600/17fa2b5ada700c4961abf7f8802f27c8efa3fabf.png");
+  background-size: 100px 80px;
+  background-position-x: left;
+  background-position-y: top;
+  background-repeat: no-repeat;
+}
+
+.social.module p {
+  padding-left: 83px;
+  background: url("https://64.media.tumblr.com/3a5a156cf969586e3b5bb4caca1411f5/1cd213b29eeb43b4-11/s500x750/ea782bdfce9d87f884067da8994a24ba555590f6.png");
+  background-size: 80px 78px;
+  background-position-x: left;
+  background-position-y: top;
+  background-repeat: no-repeat;
+}
+
+.comment .userstuff {
+  padding-right: 67px;
+  padding-bottom: 50px;
+  background: url("https://64.media.tumblr.com/d20bf7647237bb818793d7a90e058caa/1cd213b29eeb43b4-f1/s100x200/8d178a1264f6ba92ded8cce766725c4f032412a5.png");
+  background-position-x: right;
+  background-position-y: top;
+  background-repeat: no-repeat;
+  background-size: 64px 90px;
+}
+
+.comment .icon .visitor {
+  background: url("https://64.media.tumblr.com/cd840fbd4758683dbab1977b094f524d/28df75b586705f4b-5b/s400x600/4ca097cd29cdd643decfb25b921722945d0e98fb.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+/* ===== BORDER IMAGES & FRAMES ===== */
+/* Comment frames */
+li.comment {
+  background: transparent;
+  border: 15px solid transparent;
+  border-image: url("https://64.media.tumblr.com/f41ef07fc7997cd770446b21475546f3/7fa12c05ca858dab-b1/s1280x1920/1fc5b46481a0ebb63b5c97bb0faf91f654fd6de4.png") 30 round;
+}
+
+/* Notice/alert frames */
+.notice,
+.comment_notice,
+.kudos_notice,
+ul.notes,
+.caution,
+.error,
+.comment_error,
+.kudos_error,
+.alert.flash,
+.LV_invalid {
+  border: 10px solid transparent;
+  border-image: url("https://64.media.tumblr.com/67f8627de4b2213b0bdf08ddb6417407/7fa12c05ca858dab-41/s75x75_c1/5ff1af4632db977988c7ecec5a8990e744f180dc.png") 30 stretch;
+  background: rgba(197, 179, 127, .2);
+  box-shadow: none;
+  color: #a3925f;
+}
+
+/* Workskin frame */
+#workskin {
+  border: 50px solid transparent;
+  border-image: url("https://64.media.tumblr.com/5b41b48ccce874ea293e7503e1dce1fd/ad2373978cc6ca4e-52/s640x960/422f4d1e1b61066e11832919423caba615241c68.png") 25% round;
+}
+
+/* Form frames */
+form dl,
+fieldset dl dl,
+fieldset fieldset fieldset,
+fieldset fieldset dl dl,
+dd.hideme,
+form blockquote.userstuff {
+  background: transparent;
+  border: 40px solid transparent;
+  border-image: url("https://64.media.tumblr.com/7c6a8b656db59323b562c6944ba76763/1cd213b29eeb43b4-0a/s500x750/662198249ccd0ad83982a41fd31928e29b657d72.png") 18% round;
+}
+
+/* Current/selected item frame */
+.actions a:active,
+.current,
+a.current,
+a:link.current,
+#dashboard .current,
+.current a:visited {
+  background: transparent;
+  color: #8070bb;
+  box-shadow: none;
+  border: 6px solid transparent;
+  border-image: url("https://64.media.tumblr.com/0849a3a78370bb608bcf2659f2e8950d/7fa12c05ca858dab-b7/s100x200/dc6d6de59b7a362bf6c6b33f4c750bb0d331526a.png") 20% round;
+}
+
+/* Blurb frames */
+li.blurb {
+  border: 6px solid transparent;
+  border-image: url("https://64.media.tumblr.com/0849a3a78370bb608bcf2659f2e8950d/7fa12c05ca858dab-b7/s100x200/dc6d6de59b7a362bf6c6b33f4c750bb0d331526a.png") 20% round;
+}
+
+.dashboard .own {
+  border: 6px solid transparent;
+  border-image: url("https://64.media.tumblr.com/5f8e20c4b20558b11fc275e80b76c74b/7fa12c05ca858dab-cd/s100x200/1a22dcdc080134cc6cfad2c323e023deae3e43fb.png") 20% round;
+  background: transparent;
+  color: white;
+}
+
+/* Legend frames */
+form.verbose legend,
+.verbose form legend {
+  background: #e8e1cc;
+  border: 6px solid transparent;
+  border-image: url("https://64.media.tumblr.com/a7ea04b3c984ae0fdee4e12885674674/7fa12c05ca858dab-53/s75x75_c1/ca8d73a0908b0c63e121484792d2b2e8c60d2d3b.png") 30 stretch;
+  box-shadow: none;
+}
+
+/* Dashboard frame */
+#dashboard.own {
+  border-top: 15px solid transparent;
+  border-bottom: 15px solid transparent;
+  border-image: url("https://64.media.tumblr.com/fc5f3eb590f8e3cb5dd70ec1aaa5dcc7/7fa12c05ca858dab-5c/s1280x1920/2226127fb15b689f79bc49f1f125775631548caf.png") 100 round;
+}
+
+/* Stats chart frame */
+#stat_chart svg {
+  filter: sepia(40%) contrast(90%);
+  border: 10px solid transparent;
+  border-image: url("https://64.media.tumblr.com/17fce7f6a8cbd61067eb2d28c290adc8/7fa12c05ca858dab-5b/s1280x1920/2baa8b24ce7efc8c971319dd025e6c274ffc3ea7.png") 30 round;
+}
+
+/* ===== BUTTONS & INTERACTIVE ELEMENTS ===== */
+.actions a,
+.actions a:link,
+.action,
+.action:link,
+.actions button,
+.actions input,
+input[type="submit"],
+button,
+.actions label {
+  background: linear-gradient(180deg,rgba(224, 193, 114, 1) 0%, rgba(186, 149, 96, 1) 100%);
+  border-style: outset;
+  border-width: 2px;
+  border-color: #e0c172;
+}
+
+.actions a:hover,
+.actions button:hover,
+.actions input:hover,
+.actions a:focus,
+.actions button:focus,
+.actions input:focus,
+label.action:hover,
+.action:hover,
+.action:focus {
+  background: rgba(224, 193, 114, .75);
+  box-shadow: none;
+  color: white;
+}
+
+/* ===== TAGS STYLING ===== */
+/* Base tag styles */
+a.tag,
+a.tag:visited,
+a.tag:link {
+  display: inline-block;
+  padding: 2px 5px;
+  margin: 2px 0px;
+  border-radius: 5px;
+}
+
+.commas li:after {
+  content: "";
+}
+
+/* Warning tags (red) */
+.warnings .tag,
+li.warnings a,
+dl.meta dd.warning a.tag {
+  background: url("https://i.imgur.com/DuT1gfT.png");
+  color: #d54c58 !important;
+}
+
+.warnings .tag:hover,
+li.warnings a:hover,
+li.warnings a:visited:hover,
+dl.meta dd.warning a.tag:hover,
+dl.meta dd.warning a.tag:visited:hover {
+  background: #d54c58 !important;
+  color: #f3f0e5 !important;
+  border: 1px solid #f3f0e5;
+}
+
+ul.tags li.warnings:first-child:before {
+  content: "🔶🔷🔶 ";
+}
+
+/* Relationship tags (blue) */
+.relationships .tag,
+li.relationships a,
+dl.meta dd.relationship a.tag {
+  background: url("https://i.imgur.com/DuT1gfT.png");
+  color: #78a6c4 !important;
+}
+
+.relationships .tag:hover,
+li.relationships a:hover,
+li.relationships a:visited:hover,
+dl.meta dd.relationship a.tag:hover,
+dl.meta dd.relationship a.tag:visited:hover {
+  background: #78a6c4 !important;
+  color: #f3f0e5 !important;
+  border: 1px solid #f3f0e5;
+}
+
+/* Character tags (orange) */
+.characters .tag,
+li.characters a,
+dl.meta dd.character a.tag {
+  background: url("https://i.imgur.com/DuT1gfT.png");
+  color: #cb7040 !important;
+}
+
+.characters .tag:hover,
+li.characters a:hover,
+li.characters a:visited:hover,
+dl.meta dd.character a.tag:hover,
+dl.meta dd.character a.tag:visited:hover {
+  background: #cb7040 !important;
+  color: #f3f0e5 !important;
+  border: 1px solid #f3f0e5;
+}
+
+/* Freeform tags (green) */
+.freeforms .tag,
+li.freeforms a,
+dl.meta dd.freeform a.tag {
+  background: url("https://i.imgur.com/DuT1gfT.png") !important;
+  color: #75a57f !important;
+}
+
+.freeforms .tag:hover,
+li.freeforms a:hover,
+li.freeforms a:visited:hover,
+dl.meta dd.freeform a.tag:hover,
+dl.meta dd.freeform a.tag:visited:hover {
+  background: #75a57f !important;
+  color: #f3f0e5 !important;
+  border: 1px solid #f3f0e5;
+}
+
+/* Fandom tags (purple - special hover handling) */
+.fandoms .tag,
+li.fandoms a,
+dl.meta dd.fandom a.tag {
+  color: #8070bb !important;
+}
+
+.fandoms .tag:visited,
+li.fandoms a:visited,
+dl.meta dd.fandom a.tag:visited {
+  color: #b2acc5 !important;
+}
+
+.fandoms .tag:hover,
+li.fandoms a:hover,
+li.fandoms a:visited:hover,
+dl.meta dd.fandom a.tag:hover,
+dl.meta dd.fandom a.tag:visited:hover {
+  background: transparent !important;
+  border: 1px solid transparent !important;
+  color: #8070bb !important;
+}
+
+/* ===== LINK COLOR OVERRIDES ===== */
+/* Work links */
+.work .heading a:link,
+.blurb .heading a:link,
+h4 a:link[href*="/works/"] {
+  color: #8070bb !important;
+}
+
+.work .heading a:visited,
+.blurb .heading a:visited,
+h4 a:visited[href*="/works/"] {
+  color: #b2acc5 !important;
+}
+
+/* Series links */
+.blurb ul.series a:link {
+  color: #8070bb !important;
+}
+
+.blurb ul.series a:visited {
+  color: #b2acc5 !important;
+}
+
+/* ===== TYPOGRAPHY & TEXT EFFECTS ===== */
+/* Drop caps */
+#workskin p:first-child:first-letter,
+li.blurb p:first-child:first-letter {
+  color: #d54c58;
+  float: left;
+  font-family: Georgia, serif;
+  font-size: 70px;
+  line-height: 50px;
+  padding-top: 2px;
+  padding-right: 6px;
+  padding-left: 4px;
+}
+
+/* Question styling */
+.question {
+  color: #d54c58;
+  font-weight: normal;
+}
+
+span.question {
+  color: #d54c58;
+  font-weight: normal;
+  border: 2px solid #d54c58;
+  box-shadow: none;
+}
+
+/* ===== LAYOUT & SPACING ===== */
+div.preface {
+  margin: 0;
+  border-bottom: 2px solid #000;
+}
+
+dl.meta {
+  margin-top: 2em;
+  margin-bottom: 3em;
+}
+
+p.kudos {
+  padding-left: 8.3em;
+  background: url("https://64.media.tumblr.com/17e0976728bcb357b84bade151174540/1cd213b29eeb43b4-d4/s250x400/31d5b967da1fe530bfb71b31d282b9e42f7a6245.png");
+  background-size: 100px 112px;
+  background-repeat: no-repeat;
+  min-height: 112px;
+  color: white;
+}
+
+#footer.region {
+  border-top: 5px solid #d6caa5;
+  background: url("https://64.media.tumblr.com/b0d2bb70b9e312e102c232ce63897fbc/ad2373978cc6ca4e-08/s1280x1920/2f5b97b121b5b28ccdd829bbf196068c32dc20f6.png");
+  background-size: contain;
+  background-position-x: right;
+  background-position-y: bottom;
+  background-repeat: no-repeat;
+}
+
+/* ===== SPECIFIC PAGE STYLES ===== */
+/* Comment threads */
+.comment h4.byline {
+  background: #24542f;
+}
+
+.thread .even {
+  background: #a3925f;
+}
+
+/* Dashboard */
+#dashboard a,
+#dashboard span {
+  background: none;
+  color: #d54c58;
+}
+
+#dashboard,
+#dashboard.own,
+#dashboard.admin.region {
+  background: none;
+  color: #ab3740;
+}
+
+.own {
+  background: #e2d9bf;
+}
+
+/* Forms */
+fieldset,
+fieldset fieldset {
+  background: transparent;
+  box-shadow: none;
+}
+
+fieldset.warnings {
+  margin: 0;
+  padding: 0;
+}
+
+.toggled form,
+.dynamic form {
+  border: none;
+  background: transparent;
+  box-shadow: none;
+}
+
+div.dynamic {
+  background: transparent;
+}
+
+/* Home page */
+.home .header h2 {
+  text-align: left;
+  color: white;
+}
+
+.news.admin.home {
+  background: url("https://64.media.tumblr.com/9dfe1c6f5dfad5658e26901c82be30fd/28df75b586705f4b-5d/s400x600/cb1443024c061c6dd50795d942ace989e82cedb6.png");
+  background-position-x: right;
+  background-position-y: 400px;
+  background-repeat: no-repeat;
+  background-size: 20%;
+  color: white;
+}
+
+.module.news.group .userstuff {
+  width: 80%;
+  text-align: left;
+  color: white;
+}
+
+/* Documentation page */
+#main.system.docs.about.region {
+  margin-top: 2em;
+  padding-bottom: 20%;
+  margin-bottom: 2em;
+  background: url("https://64.media.tumblr.com/7971c0560aa8d5da25924be32dab7eee/28df75b586705f4b-23/s1280x1920/128ab3ced9e8cc437bbaee73f1013a279866dcd8.png");
+  background-size: 60%;
+  background-repeat: no-repeat;
+  background-position-x: center;
+  background-position-y: bottom;
+}
+
+/* Media index */
+.media-index .listbox {
+  background: url("https://64.media.tumblr.com/f58fa875ee756e60a1497a5d48e128c0/7fa12c05ca858dab-3e/s1280x1920/15091479880caf89a992d894d98125571482120a.png");
+  background-size: 30%;
+  border: 2px solid #d54c58;
+  box-shadow: none;
+  color: white;
+}
+
+.media-index .listbox h3.heading a {
+  color: #f3f0e5;
+  font-weight: bold;
+  text-shadow: 0px 0px 10px #000;
+}
+
+/* Profile page */
+.profile-show.dashboard.region dl.meta {
+  border: none;
+  box-shadow: none;
+  background: url("https://64.media.tumblr.com/f86815894a9b322f18d7754fa98b18df/7fa12c05ca858dab-b1/s1280x1920/83e752cf5bc9512c39a0877605cd41cff9caceda.png");
+  background-position-x: right;
+  background-size: contain;
+  background-repeat: no-repeat;
+  color: white;
+}
+
+/* Works show page */
+.works-show.region div.wrapper {
+  border: none;
+  box-shadow: none;
+  background: url("https://64.media.tumblr.com/6fdc92a6e98b450d03f65bb1538acb0e/7fa12c05ca858dab-83/s500x750/86dae0593b29adb575c45a9a2cbfb7c763a6d8bb.png");
+  background-position-x: right;
+  background-position-y: top;
+  background-size: 30%;
+  background-repeat: no-repeat;
+  color: white;
+}
+
+/* User pages */
+.users-show.dashboard.region .listbox,
+.listbox {
+  background: url("https://64.media.tumblr.com/d25d69318304bd15ebd450f38bef1f95/7fa12c05ca858dab-59/s75x75_c1/c62c92727d706ec3065c46fc1042ad817fc3cb99.png");
+  background-repeat: repeat;
+  box-shadow: none;
+  color: white;
+}
+
+.users-show.dashboard.region .listbox > .heading,
+.listbox > .heading {
+  color: #e8e1cc;
+}
+
+.listbox .index {
+  box-shadow: none;
+  color: white;
+}
+
+.wrapper {
+  box-shadow: none;
+}
+
+/* Collection header */
+#header.region.collection h2 {
+  background: url("https://64.media.tumblr.com/fae2c6241b0edf4517f5b08dfb522475/7fa12c05ca858dab-07/s1280x1920/fd96fa0fa907b6bb07d64fb648c29278fac87b46.png");
+  background-repeat: repeat-x;
+  background-size: contain;
+  color: #f9f7f2;
+  text-shadow: 0px 0px 8px #000;
+}
+
+/* Stats page */
+.stats-index.dashboard.region .actions.module {
+  margin-top: 2em;
+}
+
+dl.statistics.meta.group {
+  background: url("https://64.media.tumblr.com/eb17f6916f329d206e7c83c2a5c43f98/2ff582fea26b7b91-67/s500x750/03d0c6c520cd38847fc13d8ac20157c9c8229f79.png");
+  background-position-x: right;
+  background-position-y: bottom;
+  background-repeat: no-repeat;
+  background-size: 250px 232px;
+}
+
+/* Bookmark counts */
+.bookmark .count a {
+  border: none;
+  background-color: transparent;
+  color: white;
+}
+
+/* Favorite modules */
+.splash .favorite li:nth-of-type(odd) a {
+  background: #e2d9bf;
+}
+
+.favorite.module.odd {
+  background: url("https://64.media.tumblr.com/25479c3a33679580f8c278d08050f198/2ff582fea26b7b91-b8/s400x600/2a2e87b54e570b1d66e881af098597af96e97cfd.png");
+  background-position-x: right;
+  background-position-y: bottom;
+  background-size: 40%;
+  background-repeat: no-repeat;
+}
+
+/* Social sharing buttons */
+.resp-sharing-button--twitter,
+.resp-sharing-button--tumblr {
+  background: #366c89 !important;
+  border: 1px solid #366c89 !important;
+  border-radius: 5px;
+}
+
+/* Admin user content */
+.admin.userstuff ul:nth-of-type(1) {
+  background: url("https://64.media.tumblr.com/b2ceca88711e2d99c0dcff84e1fea1ad/2ff582fea26b7b91-24/s500x750/682a1c838b122f6bad55dbd4095d53a1eeb33fde.png");
+  background-position-x: right;
+  background-position-y: bottom;
+  background-size: 150px 193px;
+  background-repeat: no-repeat;
+}
