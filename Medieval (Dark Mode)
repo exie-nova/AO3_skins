@@ -192,7 +192,6 @@ ul.notes,
   border-image: url("https://64.media.tumblr.com/5b41b48ccce874ea293e7503e1dce1fd/ad2373978cc6ca4e-52/s640x960/422f4d1e1b61066e11832919423caba615241c68.png") 25% round;
 }
 
-/* Form frames */
 form dl,
 fieldset dl dl,
 fieldset fieldset fieldset,
@@ -200,8 +199,31 @@ fieldset fieldset dl dl,
 dd.hideme,
 form blockquote.userstuff {
   background: transparent;
-  border: 40px solid transparent;
-  border-image: url("https://64.media.tumblr.com/7c6a8b656db59323b562c6944ba76763/1cd213b29eeb43b4-0a/s500x750/662198249ccd0ad83982a41fd31928e29b657d72.png") 18% round;
+  border: 15px solid transparent;
+  border-image: url("https://64.media.tumblr.com/7c6a8b656db59323b562c6944ba76763/1cd213b29eeb43b4-0a/s500x750/662198249ccd0ad83982a41fd31928e29b657d72.png") 10% round !important; /* Changed from 18% to 10% */
+  border-image-slice: 8% !important; /* Changed from 18% to 10% */
+  border-image-repeat: round !important;
+  color: #f3f0e5 !important;
+  padding: 5px !important; /* Reduced from 15px to 5px */
+}
+
+/* Ensure all text inside these elements uses the correct color */
+form dl *,
+fieldset dl dl *,
+fieldset fieldset fieldset *,
+fieldset fieldset dl dl *,
+dd.hideme *,
+form blockquote.userstuff *:not(button):not(input):not(textarea):not(select) {
+  color: #f3f0e5 !important;
+}
+
+/* But keep labels/headings slightly different if needed */
+form dl dt,
+fieldset dl dl dt,
+form dl legend,
+fieldset dl dl legend {
+  color: #e0c172 !important;
+  font-weight: bold;
 }
 
 /* Current/selected item frame */
@@ -422,9 +444,10 @@ h4 a:visited[href*="/works/"] {
 }
 
 /* ===== TYPOGRAPHY & TEXT EFFECTS ===== */
-/* Drop caps */
-#workskin p:first-child:first-letter,
-li.blurb p:first-child:first-letter {
+/* Drop caps - only for work content, not bookmark status */
+#workskin > p:first-child:first-letter,
+.blurb .userstuff p:first-child:first-letter,
+.blurb .summary p:first-child:first-letter {
   color: #d54c58;
   float: left;
   font-family: Georgia, serif;
@@ -433,6 +456,30 @@ li.blurb p:first-child:first-letter {
   padding-top: 2px;
   padding-right: 6px;
   padding-left: 4px;
+}
+
+/* ===== BOOKMARK STYLES ===== */
+.bookmark .count,
+.bookmark .status {
+  background: url("https://i.imgur.com/DuT1gfT.png");
+  background-size: 300px;
+  display: inline-block;
+  padding: 2px 6px;
+  border-radius: 3px;
+  margin: 0 2px;
+  vertical-align: middle; /* Align with other inline elements */
+}
+
+/* Style the text inside the count/status */
+.bookmark .count a,
+.bookmark .status a {
+  color: #d54c58 !important;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.blurb span.text {
+  color: transparent;
 }
 
 /* Question styling */
